@@ -1,4 +1,4 @@
-# CrownPull
+# Tooth Rodeo
 
 A black-and-white cartoon for Apple Watch. Pick a tooth, turn the Digital Crown and see how the face reacts.
 
@@ -12,11 +12,11 @@ Tap **START GAME**, then tap a tooth. Turn the Digital Crown in either direction
 
 **SCORES** shows your five best rounds on this watch. **SETTINGS** lets you adjust effects and background music separately. If the game is quiet, check both the in-app levels and your watch volume.
 
-CrownPull runs independently on Apple Watch with watchOS 10 or later. It is a cartoon for entertainment only and offers no dental advice.
+Tooth Rodeo runs independently on Apple Watch with watchOS 10 or later. It is a cartoon for entertainment only and offers no dental advice.
 
 ## Privacy Policy
 
-CrownPull runs offline. It does not collect, transmit, sell or share personal data. The app uses no accounts, analytics, ads, tracking or third-party data collection services. Scores and preferences stay on the watch. Removing the app may erase them.
+Tooth Rodeo runs offline. It does not collect, transmit, sell or share personal data. The app uses no accounts, analytics, ads, tracking or third-party data collection services. Scores and preferences stay on the watch. Removing the app may erase them.
 
 The voices and facial movements are prerecorded. The app does not access your microphone, camera, contacts, location or health data.
 
